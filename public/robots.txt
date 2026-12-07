@@ -1,0 +1,8 @@
+User-agent: *
+Disallow: /dashboard
+Disallow: /profile
+Disallow: /exercises
+Disallow: /reviews
+Disallow: /admin
+Disallow: /login
+Disallow: /register
